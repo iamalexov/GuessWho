@@ -16,28 +16,7 @@ if (password.length < 8) {
     return;
 }
 
-try {
-    const response = await fetch('/api/signup', {
-        method: 'POST',
-        headers : {
-            'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-            email,
-            password,
-        }),
-    });
-
-    if (!response.ok) {
-        throw new Error('Sign up failed');
-    }
-    const data = await response.json();
-
-    alert(data.message);
-    } catch (error) {
-        console.error(error);
-        alert('Something went wrong.');
-    }
+window.location.href = "profile.html";
 
 
 });
