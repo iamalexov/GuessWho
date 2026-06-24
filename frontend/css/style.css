@@ -17,3 +17,8 @@
       display: block;
       margin: 10px 0;
   }
+  .sign-up-button {
+    background: rgb(89, 96, 26);
+    color: white;
+    border-radius: 8px;
+}
